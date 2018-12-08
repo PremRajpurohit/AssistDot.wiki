@@ -1,0 +1,6 @@
+Welcome to the AssistDot wiki!
+
+You can download and open with android studio. You have to manage some problems of Gradle.
+
+Snapshots 
+
